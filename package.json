@@ -1,9 +1,9 @@
 {
   "name": "cookie-clicker-four-fours-ascender",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
-  "description": "Cookie Clicker mod that auto-ascends when legacy contains four 4s.",
+  "description": "Cookie Clicker mod that auto-ascends when legacy contains four 4s and preserves Steam achievements.",
   "scripts": {
-    "check": "node --check mod.js"
+    "check": "node --check main.js && node --check mod.js"
   }
 }

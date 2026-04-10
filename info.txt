@@ -1,0 +1,11 @@
+{
+  "Name": "Four Fours Ascender",
+  "ID": "fourFoursAscender",
+  "Author": "Quinn",
+  "Description": "Automatically ascends when your total legacy value contains at least four 4 digits while keeping Steam achievements enabled.",
+  "ModVersion": 0.3,
+  "GameVersion": 1.0466,
+  "Date": "09/04/2026",
+  "Dependencies": [],
+  "AllowSteamAchievs": 1
+}

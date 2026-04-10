@@ -1,7 +1,7 @@
 {
   "id": "fourFoursAscender",
   "name": "Four Fours Ascender",
-  "version": "0.2.0",
-  "description": "Automatically ascends when your total legacy value contains at least four 4 digits.",
-  "entry": "mod.js"
+  "version": "0.3.0",
+  "description": "Automatically ascends when your total legacy value contains at least four 4 digits while keeping Steam achievements enabled.",
+  "entry": "main.js"
 }
