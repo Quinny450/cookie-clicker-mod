@@ -1,0 +1,9 @@
+{
+  "name": "cookie-clicker-mod-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter repository for a Cookie Clicker mod.",
+  "scripts": {
+    "check": "node --check mod.js"
+  }
+}

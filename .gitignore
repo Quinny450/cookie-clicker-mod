@@ -1,0 +1,11 @@
+# Node / editor noise
+node_modules/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local environment files
+.env
+.env.*

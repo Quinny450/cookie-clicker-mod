@@ -1,0 +1,7 @@
+{
+  "id": "starterBakery",
+  "name": "Starter Bakery",
+  "version": "0.1.0",
+  "description": "Example Cookie Clicker mod starter that adds a simple bonus button and saved state.",
+  "entry": "mod.js"
+}
