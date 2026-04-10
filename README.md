@@ -1,12 +1,12 @@
-# Cookie Clicker Mod Starter
+# Four Fours Ascender
 
-A starter repository for building and sharing a Cookie Clicker mod.
+A Cookie Clicker mod that automatically ascends once your legacy value contains at least four `4` digits.
 
-This repo ships with a small example mod called `Starter Bakery`. It adds a button to the left side of the game that grants a small cookie bonus and keeps track of how many times it has been used.
+The mod also adds a small toggle button to the left side of the game so you can turn the watcher on or off without reloading the page.
 
 ## What is included
 
-- `mod.js`: the file Cookie Clicker loads
+- `mod.js`: the auto-ascend mod Cookie Clicker loads
 - `modinfo.json`: lightweight project metadata
 - `package.json`: a tiny project manifest with a syntax-check script
 
@@ -26,16 +26,17 @@ For a local test, serve this folder with a simple static server and point `Game.
 
 - The mod uses `Game.registerMod`, which is the standard Cookie Clicker mod entry point.
 - State is saved with the normal Cookie Clicker save system through the mod's `save` and `load` methods.
-- The example UI is injected with plain DOM APIs to keep the starter dependency-free.
+- The legacy watcher checks the total legacy value available from the current save and ascends once that value includes four `4` digits.
+- The small UI toggle is injected with plain DOM APIs to keep the mod dependency-free.
 
 ## Extending the mod
 
-Good next steps:
+Possible next steps:
 
-- add upgrade logic
-- add custom achievements
-- hook into Cookie Clicker events
-- split the mod into source and build output once the project grows
+- make the watched digit configurable
+- add a setting for exact matches versus at-least matches
+- show the current legacy count in a dedicated status panel
+- add automatic reincarnation logic after ascension if you want a full loop
 
 ## Validate the file
 

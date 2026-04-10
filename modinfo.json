@@ -1,7 +1,7 @@
 {
-  "id": "starterBakery",
-  "name": "Starter Bakery",
-  "version": "0.1.0",
-  "description": "Example Cookie Clicker mod starter that adds a simple bonus button and saved state.",
+  "id": "fourFoursAscender",
+  "name": "Four Fours Ascender",
+  "version": "0.2.0",
+  "description": "Automatically ascends when your total legacy value contains at least four 4 digits.",
   "entry": "mod.js"
 }
